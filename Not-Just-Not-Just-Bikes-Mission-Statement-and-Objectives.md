@@ -18,7 +18,7 @@ A common argument is that a large contributor to unaffordability in cities is du
 * %population by zoning type (spatial join at lowest level of census data)
 
 ### Questions
-* Does the %land area devoted to certain types of zoning and/or building type correlate with housing costs or cost of living (as proposed by the "missing middle" argument
+* Does the %land area devoted to certain types of zoning and/or building type correlate with housing costs or cost of living (as proposed by the "missing middle" argument)
 * How is the population of a city distributed in different housing types?
 * Where is wealth and income concentrated?
 * Does the proportion of land-use in a city devoted to single-family housing predict wealth or income in that city?
